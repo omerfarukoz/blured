@@ -1,3 +1,0 @@
-
-class MQTTService:
-    pass

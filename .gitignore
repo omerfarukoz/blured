@@ -1,1 +1,8 @@
-env
+env/
+__pycache__/
+*.pyc
+
+note_to_me.md
+
+.DS_Store
+**/.DS_Store
