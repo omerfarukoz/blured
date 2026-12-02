@@ -5,3 +5,9 @@ class Transporter(BaseModel):
     current_location: list[float]
     capacity: float
     current_weight: float
+
+
+class AssignTransporterRequest(BaseModel):
+    capacity: float
+    current_weight: float = 0.0
+
