@@ -1,0 +1,54 @@
+/* ==========================================================================
+   Strict 10-Swatch Monochrome & Deep Plum Palette
+   Zero red, zero yellow — purely derived from the user's 10 brand swatches.
+   ========================================================================== */
+
+:root {
+  /* Exact 10-Swatch Palette */
+  --palette-obsidian: #0e0e0e;
+  --palette-paper: #fafafa;
+  --palette-charcoal: #323232;
+  --palette-silver: #bcbcbc;
+  --palette-graphite: #555555;
+  --palette-ash: #9a9a9a;
+  --palette-steel: #787878;
+  --palette-plum: #442b35;
+  --palette-mauve: #634b54;
+  --palette-noir-plum: #2b1d24;
+
+  /* Semantic Surfaces */
+  --surface-canvas: #0e0e0e;
+  --surface-panel: #151415;
+  --surface-elevated: #1e1d1e;
+  --surface-card: #242223;
+  --surface-card-hover: #2c292b;
+  --surface-inverted: #fafafa;
+  --surface-accent: #2b1d24;
+  --surface-accent-strong: #442b35;
+
+  /* Semantic Hairline Borders */
+  --border-subtle: rgba(250, 250, 250, 0.07);
+  --border-default: #323232;
+  --border-strong: #555555;
+  --border-accent: #634b54;
+
+  /* Semantic Ink */
+  --ink-primary: #fafafa;
+  --ink-secondary: #bcbcbc;
+  --ink-muted: #9a9a9a;
+  --ink-dim: #787878;
+  --ink-inverted: #0e0e0e;
+
+  /* Status Tones — Strictly Within the Plum & Monochrome Palette */
+  --status-active: #fafafa;
+  --status-attention: #fafafa;
+  --status-attention-accent: #634b54;
+  --status-attention-bg: #2b1d24;
+  --status-attention-border: #634b54;
+  --status-unknown: #bcbcbc;
+
+  /* Typography — Tall Condensed Technical Grotesk (2xA Studio Style) */
+  --font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-sans: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-mono: 'Barlow Condensed', 'IBM Plex Mono', monospace;
+}
